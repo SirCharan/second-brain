@@ -1,15 +1,15 @@
 {
-  "computed_at": "2026-12-11T03:30:05.697Z",
+  "computed_at": "2026-12-12T03:37:17.215Z",
   "since": "2026-07-06",
-  "sessions": 1613,
-  "turns": 7900,
-  "notes": 9042,
-  "throughput_tokens": 862117817,
-  "gross_saved_tokens": 13065300,
-  "injection_cost_tokens": 5418200,
-  "net_saved_tokens": 7647100,
-  "usd_saved": 38.24,
-  "pct_of_throughput": 0.9,
+  "sessions": 1603,
+  "turns": 7913,
+  "notes": 9099,
+  "throughput_tokens": 898532117,
+  "gross_saved_tokens": 12984300,
+  "injection_cost_tokens": 5409400,
+  "net_saved_tokens": 7574900,
+  "usd_saved": 37.87,
+  "pct_of_throughput": 0.8,
   "assumptions": {
     "bytes_per_token": 4,
     "hit_rate": 0.25,
@@ -538,6 +538,11 @@
       "date": "2026-12-11",
       "net_tokens": 7647100,
       "usd": 38.24
+    },
+    {
+      "date": "2026-12-12",
+      "net_tokens": 7574900,
+      "usd": 37.87
     }
   ]
 }
